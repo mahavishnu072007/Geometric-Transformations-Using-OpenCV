@@ -135,10 +135,10 @@ plt.title("Cropped Image")
 plt.axis('off')
 ```
 ### Developed By:
-**Name:** VARUNA R
+**Name:** MAHA VISHNU S
 
 ### Register No:
-212225040483 
+212225220059 
 
 ---
 
